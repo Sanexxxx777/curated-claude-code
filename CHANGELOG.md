@@ -4,6 +4,9 @@ All notable changes to this harness. The rule for this file mirrors the repo's o
 
 ## [Unreleased]
 ### Added
+- **README: companion tool `once-guard`.** A coding agent that loses its ssh connection mid-command does not know whether the command ran, and its default is to retry. For a money transfer or a deploy that doubles the effect. The hook records every risky run and refuses an identical retry until the outcome is verified; an independent review took it through three rounds, each of which found a way a retry still slipped through.
+- **README: companion tool `transcript-drift`.** Tools that read Claude Code transcripts break silently when the format changes. Between September and December 2026 one machine's transcripts gained 14 entry types and 46 keys; the tool shows each change with the version it arrived in.
+- **README: companion tool `lean-statement-lint`.** A Lean statement can compile and still claim less than its author meant. The README keeps the measured precision of every rule, including the ten that were too noisy on real data and were demoted to info.
 - **README: companion tool `reply-ending`.** Tells whether an agent's turn ended by asking you for something (a question, a decision, a command only you can run) or only reported, with a Stop hook that notifies only in the first case. Most asks in real sessions have no question mark, so "ends with ?" found 3 of 42 in a blind sample and this found 35.
 - **README: companion tool `variant-diff`.** Screenshots N design variants and flags pairs that are one page in other colours. Measured on recolours other people made (dark modes, Bootstrap themes), and its README says what it misses: a skeleton reused with new text and pictures.
 
