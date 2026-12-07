@@ -94,6 +94,9 @@ Small tools built while running this harness. Each one is standalone Python (std
 | [`ref-rot`](https://github.com/Sanexxxx777/ref-rot) | File paths your `AGENTS.md` / `CLAUDE.md` point the agent at that no longer exist, and where git history says they went. |
 | [`reply-ending`](https://github.com/Sanexxxx777/reply-ending) | Whether an agent's last message asks you for something or only reports, plus a Stop hook that notifies only when it asks. Russian and English. |
 | [`variant-diff`](https://github.com/Sanexxxx777/variant-diff) | Whether two of the design variants an agent gave you are one page in different colours, from screenshots. |
+| [`once-guard`](https://github.com/Sanexxxx777/once-guard) | A Bash hook that refuses to re-run a risky command whose last outcome is unknown (ssh exit 255, timeout, an exit code hidden by a pipe) until the agent verifies the target and passes a one-time token. |
+| [`transcript-drift`](https://github.com/Sanexxxx777/transcript-drift) | Tells you when the Claude Code transcript format changes: new entry types, new or vanished keys, and the version where each first appeared. Values are never stored. |
+| [`lean-statement-lint`](https://github.com/Sanexxxx777/lean-statement-lint) | Text-only checks that a Lean 4 statement means what it says (unused binders, `sSup` of an empty set, `ℕ` subtraction), with per-rule precision measured on formal-conjectures. |
 | [`secret-fence`](https://github.com/Sanexxxx777/secret-fence) | A PreToolUse hook that keeps secret values out of the transcript: no whole-file reads of `.env` and keys, targeted grep allowed. |
 | [`veil`](https://github.com/Sanexxxx777/veil) | Masks secrets in logs before a model reads them and puts them back in its answer. |
 | [`lure-check`](https://github.com/Sanexxxx777/lure-check) | Tells a malware-lure GitHub repo from a real one before you paste its install line. |
